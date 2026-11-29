@@ -88,6 +88,10 @@ I also contribute upstream to the projects I use at work.
   (fixes [#698](https://github.com/clicon/clixon/issues/698))
 - [CLI `compare`: no NULL dereference when `CLICON_CLI_DIFF_FORMAT` is unset](https://github.com/clicon/clixon/pull/719):
   a missing option is treated as a non-context diff format instead of crashing `clixon_cli`
+- [CLI completion for typedefs in cross-module groupings](https://github.com/clicon/clixon/pull/715):
+  unprefixed typedefs are resolved in the module that defines the grouping, fixing `config-path-info`
+  and CLI completion when the grouping is used from another module
+  (fixes [#685](https://github.com/clicon/clixon/issues/685))
 
 **[CLIgen](https://github.com/clicon/cligen)**:
 [version target in Makefile](https://github.com/clicon/cligen/pull/118), Debian packages built in CI
