@@ -67,6 +67,10 @@ I also contribute upstream to the projects I use at work.
 - `devtools`: fixed false reports of stable ABI symbol removals caused by diff context lines
   in the symbol change check
 
+Pending for 27.03 in [`dpdk-next-net`](https://dpdk.org/git/next/dpdk-next-net) (not yet in DPDK main):
+- New `lib/transceiver` library with `rte_transceiver_decode()` for SFP/QSFP module EEPROM decoding without ethdev; I am its maintainer
+- `rte_eth_module_eeprom_parse()` is removed from ethdev, testpmd decodes modules through the new library
+
 [All DPDK patches](https://patches.dpdk.org/project/dpdk/list/?submitter=3957&archive=both&state=*) · [Merged DPDK commits](https://github.com/DPDK/dpdk/commits/main/?author=khromenokroman)
 
 **[FRRouting](https://github.com/FRRouting/frr)** (`bgpd`), merged:
