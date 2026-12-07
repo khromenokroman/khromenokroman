@@ -96,6 +96,10 @@ Pending for 27.03 in [`dpdk-next-net`](https://dpdk.org/git/next/dpdk-next-net) 
   unprefixed typedefs are resolved in the module that defines the grouping, fixing `config-path-info`
   and CLI completion when the grouping is used from another module
   (fixes [#685](https://github.com/clicon/clixon/issues/685))
+- [Leafref binary search no longer accepts entries excluded by an xpath predicate](https://github.com/clicon/clixon/pull/700):
+  if the leafref path filters the list, validation falls back to a linear search, so a reference
+  to an excluded entry fails with `instance-required`
+  (related to [#669](https://github.com/clicon/clixon/issues/669))
 
 **[CLIgen](https://github.com/clicon/cligen)**:
 [version target in Makefile](https://github.com/clicon/cligen/pull/118), Debian packages built in CI
