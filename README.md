@@ -6,7 +6,7 @@
 
 **C++ developer · network software · DPDK · Linux**
 
-I build network software in C++ for Linux. At [T-Argos](https://t-argos.ru/) I work on a
+I build network software in C++ for Linux. I work on a
 next-generation firewall (NGFW) with a DPDK data plane and a Clixon (NETCONF/RESTCONF/YANG)
 management plane: transceiver diagnostics, cluster session sync, DHCP relay, CPU isolation
 for the data plane, kernel modules and configuration migration between YANG model versions.
