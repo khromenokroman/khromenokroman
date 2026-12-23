@@ -104,6 +104,13 @@ Pending for 27.03 in [`dpdk-next-net`](https://dpdk.org/git/next/dpdk-next-net) 
   a missing body is treated as an empty value, so `require-instance` rejects an empty
   reference unless a matching empty instance exists
   (fixes [#647](https://github.com/clicon/clixon/issues/647))
+- [`nacm_user_groups()` and `nacm_group_users()` look up static NACM group membership](https://github.com/clicon/clixon/pull/697):
+  plugins can list a user's groups or a group's users without parsing the NACM XML tree;
+  user and group names are matched in C instead of being interpolated into XPath
+- [Stream notifications without a matching YANG definition are rejected](https://github.com/clicon/clixon/pull/716):
+  `stream_notify()` and `stream_notify_xml()` bind the event to YANG before delivery
+  to subscribers and return -1 if binding fails
+  (fixes [#577](https://github.com/clicon/clixon/issues/577))
 
 **[CLIgen](https://github.com/clicon/cligen)**:
 [version target in Makefile](https://github.com/clicon/cligen/pull/118), Debian packages built in CI
