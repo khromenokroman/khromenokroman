@@ -100,6 +100,10 @@ Pending for 27.03 in [`dpdk-next-net`](https://dpdk.org/git/next/dpdk-next-net) 
   if the leafref path filters the list, validation falls back to a linear search, so a reference
   to an excluded entry fails with `instance-required`
   (related to [#669](https://github.com/clicon/clixon/issues/669))
+- [Empty leafref values no longer pass validation without a referred instance](https://github.com/clicon/clixon/pull/702):
+  a missing body is treated as an empty value, so `require-instance` rejects an empty
+  reference unless a matching empty instance exists
+  (fixes [#647](https://github.com/clicon/clixon/issues/647))
 
 **[CLIgen](https://github.com/clicon/cligen)**:
 [version target in Makefile](https://github.com/clicon/cligen/pull/118), Debian packages built in CI
